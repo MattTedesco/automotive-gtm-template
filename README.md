@@ -1,8 +1,12 @@
 # Automotive Marketing GTM Template
 
-A reusable Google Tag Manager Web container for automotive dealership measurement. The container is named **Sophos Automotive Marketing GTM Container**. Tags, triggers and variables use neutral names.
+A reusable Google Tag Manager Web container for automotive dealership measurement, with draft ASC event mappings for GA4 and lead-event modules for Meta and Microsoft Advertising.
 
-**[Download the Automotive container](containers/automotive.json)** — open the file, then choose **Download raw file**. Save the `.json` file, not the GitHub page.
+Built by [Matt Tedesco](https://matthewwtedesco.com) to make dealership measurement setups easier to inspect and adapt. The container is named **Sophos Automotive Marketing GTM Container**; its tags, triggers and variables use neutral names.
+
+**[Download the container](containers/automotive.json)** · [Run the offline audit](#optional-audit-the-downloaded-template) · [MIT license](LICENSE)
+
+Open the container file and choose **Download raw file**. Save the `.json` file, not the GitHub page. The export starts inactive: configure your destinations, connect real website events and consent, then verify delivery in Preview before publishing.
 
 ## What is included
 
@@ -16,7 +20,9 @@ The export contains **38 tags, 39 triggers, 52 custom variables and 5 built-in v
 
 This repository contains the Automotive template only.
 
-## 1. Create your Tag Manager account
+## 1. Create or select your Tag Manager account
+
+If the dealership already has a Web container, confirm access and use that container; a new account is not required. For a new setup:
 
 1. Sign in at [Google Tag Manager](https://tagmanager.google.com/).
 2. Choose **Create Account**. Enter your business name and country.
@@ -97,3 +103,9 @@ python3 scripts/audit_export.py
 ```
 
 The read-only audit checks the original download's structure, paused state, placeholder settings, references and manifest hash. It makes no network requests. Once you configure your own IDs or change the export, its original-template hash check should fail; keep your configured customer export private.
+
+The static audit checks the exported file. It does not confirm a successful GTM import, live event coverage, destination delivery or performance results. Validate those in your own unpublished workspace.
+
+## License
+
+Released under the [MIT License](LICENSE). Keep the copyright and license notice with copies or substantial portions of the template.
