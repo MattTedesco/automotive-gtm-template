@@ -97,3 +97,7 @@ python3 scripts/audit_export.py
 ```
 
 The read-only audit checks the original download's structure, paused state, placeholder settings, references and manifest hash. It makes no network requests. Once you configure your own IDs or change the export, its original-template hash check should fail; keep your configured customer export private.
+
+## License
+
+Released under the [MIT License](./LICENSE). You may use, change, and redistribute the template, provided the copyright notice stays with it.
